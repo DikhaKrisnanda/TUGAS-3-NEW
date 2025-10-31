@@ -18,7 +18,7 @@ public class GuessLogic {
     public boolean checkGuess(int guess) {
         attempts++;
         if (guess == numberToGuess) {
-            System.out.println(" Selamat! Tebakan kamu benar dalam " + attempts + " percobaan.");
+            System.out.println(" S " + attempts + " percobaan.");
             return true;
         } else if (guess < numberToGuess) {
             System.out.println(" Terlalu kecil!");
